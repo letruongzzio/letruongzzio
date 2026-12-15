@@ -7,12 +7,9 @@
   <a href="https://github.com/letruongzzio"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="GitHub" /></a>
 </div>
 
-**About me**
+## About me
 
 I'm currently studying at Université Grenoble Alpes (UGA), France, with a background in Data Science at the University of Science, VNU-HCM (Vietnam). My GitHub brings together projects across machine learning, computer vision, natural language processing, and data analysis.
-
-
-**Areas of interest**
 
 ## Areas of Interest
 
@@ -50,7 +47,7 @@ I'm currently studying at Université Grenoble Alpes (UGA), France, with a backg
 </table>
 
 
-**GitHub activity**
+## GitHub activity
 
 <div align="center">
   <a href="https://github.com/letruongzzio">
