@@ -22,23 +22,18 @@ Areas of interest
 📊 Data Analysis	Data exploration & predictive modeling
 	Selected projects
 
-Project	Focus
-EEG Mental Attention Classification	EEG signals · Machine learning
-Animal Image Denoising	Image restoration · U-Net
-Face Image Retrieval	Computer vision · Image retrieval
-Vietnamese–English Translation	NLP · Machine translation
-HCM House Price Prediction	Data analysis · Price prediction
-	> Some repositories are forks or collaborative academic projects. See each repository for its original authors and contributions.
-
 GitHub activity
 
 <div align="center">
   <a href="https://github.com/letruongzzio">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=letruongzzio&amp;bg_color=0d1117&amp;color=7dd3fc&amp;line=38bdf8&amp;point=e2e8f0&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" />
+    <img width="100%" src="https://gitshine.com/graph?username=letruongzzio&amp;bg_color=0d1117&amp;color=7dd3fc&amp;line=38bdf8&amp;point=e2e8f0&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="GitHub contribution activity graph"/>
   </a>
 </div>
 
-***
+---
+
 <div align="center">
-  <sub>Curiosity drives learning. Mathematics gives it structure. Code makes it real.</sub>
+  <sub>
+    Curiosity drives learning. Mathematics gives it structure. Code makes it real.
+  </sub>
 </div>
