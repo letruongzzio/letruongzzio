@@ -1,21 +1,19 @@
-<div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Le Phu Truong — Data Science Portfolio" />
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Profile Banner"/>
+</p>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Exploring+data.;Understanding+intelligence.;Building+solutions." alt="Exploring data. Understanding intelligence. Building solutions." />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=7DD3FC&center=true&vCenter=true&width=600&lines=Exploring+data.;Understanding+intelligence.;Building+solutions." alt="Typing SVG"/>
+</p>
 
-  <a href="https://www.linkedin.com/in/letruongzzio/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/letruongzzio">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:lephutruong.2210@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.univ-grenoble-alpes.fr/">
-    <img src="https://img.shields.io/badge/UGA%20·%20France-163B50?style=for-the-badge&logoColor=white" alt="Université Grenoble Alpes"/>
-  </a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/letruongzzio/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/letruongzzio"><img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="mailto:lephutruong.2210@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.univ-grenoble-alpes.fr/"><img src="https://img.shields.io/badge/UGA%20·%20France-163B50?style=for-the-badge" alt="UGA"/></a>
+</p>
+
+---
 
 ## About me
 
