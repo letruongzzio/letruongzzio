@@ -7,22 +7,50 @@
   <a href="https://github.com/letruongzzio"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="GitHub" /></a>
 </div>
 
-About me
+**About me**
 
 I'm currently studying at Université Grenoble Alpes (UGA), France, with a background in Data Science at the University of Science, VNU-HCM (Vietnam). My GitHub brings together projects across machine learning, computer vision, natural language processing, and data analysis.
 
-Areas of interest
 
-	
-🧠 Machine Learning	Models, learning algorithms & evaluation
-🔗 Deep Learning	Neural networks & representation learning
-👁️ Computer Vision	Image restoration & retrieval
-📐 Applied Mathematics	Mathematical foundations of data science
-💬 Natural Language Processing	Language modeling & machine translation
-📊 Data Analysis	Data exploration & predictive modeling
+**Areas of interest**
+
+## Areas of Interest
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 Machine Learning</h3>
+      Models, learning algorithms &amp; evaluation
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 Deep Learning</h3>
+      Neural networks &amp; representation learning
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ Computer Vision</h3>
+      Image restoration &amp; retrieval
+    </td>
+    <td width="50%" valign="top">
+      <h3>📐 Applied Mathematics</h3>
+      Mathematical foundations of data science
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💬 Natural Language Processing</h3>
+      Language modeling &amp; machine translation
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Data Analysis</h3>
+      Data exploration &amp; predictive modeling
+    </td>
+  </tr>
+</table>
 
 
-GitHub activity
+**GitHub activity**
 
 <div align="center">
   <a href="https://github.com/letruongzzio">
