@@ -3,8 +3,18 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Exploring+data.;Understanding+intelligence.;Building+solutions." alt="Exploring data. Understanding intelligence. Building solutions." />
 
-  <a href="mailto:lephutruong.2210@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&amp;logo=gmail&amp;logoColor=38BDF8" alt="Email" /></a>
-  <a href="https://github.com/letruongzzio"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&amp;logo=github&amp;logoColor=38BDF8" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/letruongzzio/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/letruongzzio">
+    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="mailto:lephutruong.2210@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.univ-grenoble-alpes.fr/">
+    <img src="https://img.shields.io/badge/UGA%20·%20France-163B50?style=for-the-badge&logoColor=white" alt="Université Grenoble Alpes"/>
+  </a>
 </div>
 
 ## About me
