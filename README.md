@@ -20,7 +20,7 @@ Areas of interest
 📐 Applied Mathematics	Mathematical foundations of data science
 💬 Natural Language Processing	Language modeling & machine translation
 📊 Data Analysis	Data exploration & predictive modeling
-	Selected projects
+
 
 GitHub activity
 
