@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Le Phu Truong — Data Science Portfolio</title><desc id="desc">Dark navy banner with a cyan neural network illustration.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1426"/><stop offset="1" stop-color="#10394b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#39bde5" stop-opacity=".19"/><stop offset="1" stop-color="#39bde5" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#9bd5ed" stroke-opacity=".075"/></pattern>
+</defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<ellipse cx="970" cy="150" rx="280" ry="200" fill="url(#glow)"/>
+<g stroke="#55c9e8" stroke-width="1.5" opacity=".38" fill="none"><path d="M790 65L870 42 970 82 1095 55 1135 168 1040 238 922 270 806 225 790 65 M790 65L865 158 970 82 1000 168 1095 55 M865 158L806 225 922 270 1000 168 1040 238 1135 168 1000 168 865 158 M870 42L865 158 922 270 M970 82L1135 168 M1095 55L1040 238"/></g>
+<g fill="#67d8ee" stroke="#a5e9f8" stroke-width="1"><circle cx="790" cy="65" r="5"/><circle cx="870" cy="42" r="4"/><circle cx="970" cy="82" r="9"/><circle cx="1095" cy="55" r="5"/><circle cx="865" cy="158" r="7"/><circle cx="1000" cy="168" r="11"/><circle cx="1135" cy="168" r="6"/><circle cx="806" cy="225" r="4"/><circle cx="922" cy="270" r="6"/><circle cx="1040" cy="238" r="7"/></g>
+<g fill="none" stroke="#67d8ee" opacity=".25"><circle cx="970" cy="82" r="19"/><circle cx="1000" cy="168" r="25"/><circle cx="865" cy="158" r="14"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="64" y="66" fill="#7dd3fc" font-size="16" letter-spacing="4" font-weight="600">DATA SCIENCE / PORTFOLIO</text><text x="60" y="139" fill="#f1f5f9" font-size="61" font-weight="700">Le Phu Truong</text><text x="64" y="185" fill="#8bd3e6" font-size="23">Data Science · Machine Learning · AI</text><path d="M64 211H124" stroke="#67d8ee" stroke-width="3" stroke-linecap="round"/><text x="64" y="247" fill="#a4b7ca" font-size="18">From mathematical foundations to intelligent systems.</text><text x="64" y="283" fill="#7b98ae" font-size="15">UNIVERSITÉ GRENOBLE ALPES · FRANCE</text></g>
+</svg>
